@@ -103,7 +103,7 @@ Estimated Net Business Gain:
 
 ### Feature Importance
 
-![Feature Importance](images/feature_importance.png)
+![Feature Importance](images/Feature%20Importance.png)
 
 ---
 
