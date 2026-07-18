@@ -96,7 +96,7 @@ Estimated Net Business Gain:
 
 ### ROC Curve
 
-![ROC Curve](images/roc_curve.png)
+![ROC Curve](images/ROC%20Curve.png)
 
 
 ---
