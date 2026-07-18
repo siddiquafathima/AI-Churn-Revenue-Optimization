@@ -96,13 +96,13 @@ Estimated Net Business Gain:
 
 ### ROC Curve
 
-![ROC Curve](outputs/roc_curve.png)
+![ROC Curve](outputs/ROC Curve.png )
 
 ---
 
 ### Feature Importance
 
-![Feature Importance](outputs/feature_importance.png)
+![Feature Importance](outputs/Feature Importance.png)
 
 ---
 
